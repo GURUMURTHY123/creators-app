@@ -1,0 +1,33 @@
+/** Profile completion copy, verbatim from frames 1:1583 to 1:1888. */
+export const profileCopy = {
+  heading: 'Complete your profile',
+  subheading: 'This is how fans will see you.',
+  firstName: 'First Name',
+  firstNamePlaceholder: 'First name',
+  lastName: 'Last Name',
+  lastNamePlaceholder: 'Last name',
+  username: 'Username',
+  usernamePlaceholder: 'Choose a username',
+  urlPlaceholder: 'creators.app/username',
+  url: (username: string) => `creators.app/${username}`,
+  continue: 'Continue',
+  replacePhoto: 'Replace Photo',
+  addPhoto: 'Add profile photo',
+  usernameTaken: 'This username is already taken.',
+  try: 'Try:',
+  photoRequired: 'A profile photo is required',
+  photoTooLarge: 'This file is too large. Please use a PNG or JPG under 5MB.',
+  photoWrongType: 'This file type is not supported. Please use a PNG or JPG under 5MB.',
+  crop: {
+    title: 'Crop your photo',
+    hint: 'For best results, use a PNG or JPG image at least 300 × 300px.',
+    zoom: 'Zoom',
+    cancel: 'Cancel',
+    save: 'Save Photo',
+  },
+  failed: {
+    title: 'Upload failed',
+    hint: 'Check your connection and try again.',
+    retry: 'Try Again',
+  },
+} as const
